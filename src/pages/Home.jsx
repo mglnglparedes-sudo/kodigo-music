@@ -2,8 +2,31 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
+const cancionesIniciales = [
+  {
+    id: 1,
+    titulo: "The Less I Know The Better",
+    artista: "Tame Impala"
+  },
+  {
+    id: 2,
+    titulo: "Do I Wanna Know?",
+    artista: "Arctic Monkeys"
+  },
+  {
+    id: 3,
+    titulo: "Electric Feel",
+    artista: "MGMT"
+  }
+];
+
 function Home() {
-  const [canciones, setCanciones] = useState([]);
+  const [canciones, setCanciones] = useState(() => {
+    const guardadas = localStorage.getItem("misCanciones");
+
+    return guardadas ? JSON.parse(guardadas) : cancionesIniciales;
+  });
+
   const [portadas, setPortadas] = useState({});
 
   const playlists = [
@@ -13,7 +36,6 @@ function Home() {
     { nombre: "Para relajarse", icono: "☾", color: "linear-gradient(135deg, #7c2d12, #ea580c)" }
   ];
 
-  // Obtener canciones guardadas
   useEffect(() => {
     const guardadas = localStorage.getItem("misCanciones");
 
@@ -22,7 +44,6 @@ function Home() {
     }
   }, []);
 
-  // Buscar portadas reales de los álbumes
   useEffect(() => {
     const buscarPortadas = async () => {
       const resultados = await Promise.all(

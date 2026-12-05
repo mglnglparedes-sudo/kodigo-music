@@ -12,6 +12,24 @@ import {
   eliminarCancionAPI
 } from "../data/api";
 
+const cancionesIniciales = [
+  {
+    id: 1,
+    titulo: "The Less I Know The Better",
+    artista: "Tame Impala"
+  },
+  {
+    id: 2,
+    titulo: "Do I Wanna Know?",
+    artista: "Arctic Monkeys"
+  },
+  {
+    id: 3,
+    titulo: "Electric Feel",
+    artista: "MGMT"
+  }
+];
+
 function Library() {
   const [parametros] = useSearchParams();
   const cancionSolicitada = parametros.get("reproducir");
@@ -23,23 +41,7 @@ function Library() {
       return JSON.parse(guardadas);
     }
 
-    return [
-      {
-        id: 1,
-        titulo: "The Less I Know The Better",
-        artista: "Tame Impala"
-      },
-      {
-        id: 2,
-        titulo: "Do I Wanna Know?",
-        artista: "Arctic Monkeys"
-      },
-      {
-        id: 3,
-        titulo: "Electric Feel",
-        artista: "MGMT"
-      }
-    ];
+    return cancionesIniciales;
   });
 
   const [nuevoTitulo, setNuevoTitulo] = useState("");
@@ -52,21 +54,13 @@ function Library() {
   const [tituloEditado, setTituloEditado] = useState("");
   const [artistaEditado, setArtistaEditado] = useState("");
 
-  // GET: consultar canciones
+  // GET: consultar la API sin reemplazar la colección musical
   useEffect(() => {
     const cargarCanciones = async () => {
-      const hayCancionesGuardadas = Boolean(
-        localStorage.getItem("misCanciones")
-      );
-
       try {
-        const datosAPI = await obtenerCanciones();
-
-        if (!hayCancionesGuardadas) {
-          setCanciones(datosAPI);
-        }
+        await obtenerCanciones();
       } catch (error) {
-        setError("No se pudieron cargar las canciones desde la API.");
+        setError("No se pudo conectar con la API.");
       } finally {
         setCargando(false);
       }
