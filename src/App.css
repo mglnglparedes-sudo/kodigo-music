@@ -1,0 +1,837 @@
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 50px;
+  background-color: #181818;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #a855f7;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #a855f7;
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+========================= */
+
+main {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 30px;
+}
+
+main h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+main > p {
+  color: #b3b3b3;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   BUSCADOR
+========================= */
+
+main > input {
+  width: 100%;
+  max-width: 450px;
+  padding: 13px;
+  margin: 15px 0;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background-color: #222;
+  color: white;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #a855f7;
+}
+
+/* =========================
+   FORMULARIOS
+========================= */
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+form input {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  background-color: #222;
+  color: white;
+  font-size: 15px;
+}
+
+/* =========================
+   BOTONES GENERALES
+========================= */
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  background-color: #a855f7;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #9333ea;
+}
+
+/* =========================
+   TARJETAS DE CANCIONES
+========================= */
+
+.song-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px;
+  margin-bottom: 12px;
+  background-color: #202020;
+  border: 1px solid #333;
+  border-radius: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.song-card:hover {
+  background-color: #292929;
+}
+
+.song-card h3 {
+  margin-bottom: 5px;
+  color: white;
+  font-size: 18px;
+}
+
+.song-card p {
+  color: #b3b3b3;
+}
+
+.song-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.song-card button {
+  padding: 9px 14px;
+}
+
+/* =========================
+   RESPONSIVE: TABLETS
+========================= */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 25px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  main {
+    padding: 30px 20px;
+  }
+}
+
+/* =========================
+   RESPONSIVE: CELULARES
+========================= */
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 22px;
+  }
+
+  main {
+    padding: 25px 15px;
+  }
+
+  main h2 {
+    font-size: 24px;
+  }
+
+  form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  form input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  form button {
+    width: 100%;
+  }
+
+  .song-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .song-card h3 {
+    font-size: 16px;
+  }
+
+  .song-actions {
+    width: 100%;
+  }
+
+  .song-actions button {
+    flex: 1;
+  }
+}
+
+/* =========================
+   PAGINA DE INICIO
+========================= */
+
+.home {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 80px 50px;
+  margin-bottom: 55px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #292044, #181818 75%);
+  border: 1px solid #393047;
+}
+
+.hero-tag {
+  color: #c084fc;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #a855f7;
+}
+
+.hero-description {
+  max-width: 600px;
+  color: #b3b3b3;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 14px 22px;
+  background-color: #a855f7;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.hero-button:hover {
+  background-color: #9333ea;
+}
+
+/* SECCION DESTACADA */
+
+.featured {
+  margin-top: 40px;
+}
+
+.featured h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.featured > p {
+  color: #b3b3b3;
+  margin-bottom: 25px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.featured-card {
+  padding: 25px;
+  background-color: #202020;
+  border: 1px solid #333;
+  border-radius: 14px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.featured-card:hover {
+  transform: translateY(-5px);
+  background-color: #292929;
+}
+
+.featured-card span {
+  display: block;
+  color: #a855f7;
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.featured-card h3 {
+  margin-bottom: 10px;
+}
+
+.featured-card p {
+  color: #b3b3b3;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE INICIO */
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 45px 22px;
+    margin-bottom: 40px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured h2 {
+    font-size: 24px;
+  }
+}
+
+/* =========================
+   PORTADAS DE ALBUMES
+========================= */
+
+.song-info {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+}
+
+.song-cover {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.song-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.song-info audio {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .song-info {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .song-cover {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+/* =========================
+   REPRODUCTOR MINIMALISTA
+========================= */
+
+.music-player {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.player-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+}
+
+/* Play y repetir */
+
+.song-card .player-button,
+.song-card .repeat-button {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #d4d4d8;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1;
+  box-shadow: none;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.song-card .player-button {
+  color: #c084fc;
+  font-size: 19px;
+}
+
+.song-card .player-button:hover,
+.song-card .repeat-button:hover {
+  color: #ffffff;
+  background: rgba(168, 85, 247, 0.12);
+  transform: none;
+}
+
+.song-card .player-button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.song-card .repeat-button.active {
+  color: #c084fc;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Barra de progreso */
+
+.player-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+  color: #a1a1aa;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.player-progress input,
+.volume-control input {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 4px;
+  border: 0;
+  border-radius: 20px;
+  background: #49414f;
+  cursor: pointer;
+  outline: none;
+}
+
+.player-progress input {
+  width: 230px;
+  max-width: 100%;
+  flex: 1;
+}
+
+/* Indicador de progreso */
+
+.player-progress input::-webkit-slider-thumb,
+.volume-control input::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 11px;
+  height: 11px;
+  border: 2px solid #f4eaff;
+  border-radius: 50%;
+  background: #b56af2;
+  box-shadow: none;
+}
+
+.player-progress input::-moz-range-thumb,
+.volume-control input::-moz-range-thumb {
+  width: 9px;
+  height: 9px;
+  border: 2px solid #f4eaff;
+  border-radius: 50%;
+  background: #b56af2;
+  box-shadow: none;
+}
+
+/* Volumen */
+
+.volume-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 45px;
+  color: #a1a1aa;
+  font-size: 17px;
+}
+
+.volume-control input {
+  width: 115px;
+}
+
+/* Mensajes de error */
+
+.player-error {
+  margin-top: 8px;
+  color: #fca5a5;
+  font-size: 13px;
+}
+
+/* Botones Editar y Eliminar */
+
+.song-card .song-actions button {
+  padding: 9px 15px;
+  border: 1px solid #49414f;
+  border-radius: 8px;
+  background: transparent;
+  color: #d4d4d8;
+  font-size: 13px;
+  font-weight: 600;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+
+.song-card .song-actions button:hover {
+  border-color: #a855f7;
+  background: rgba(168, 85, 247, 0.1);
+  color: #e9d5ff;
+}
+
+/* =========================
+   INICIO KODIGOMUSIC
+========================= */
+
+.home-page {
+  max-width: 1450px;
+  margin: auto;
+  padding: 35px;
+}
+
+.home-welcome {
+  padding: 65px;
+  min-height: 330px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #302044, #191919 75%);
+  border: 1px solid #393044;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  margin-bottom: 55px;
+}
+
+.home-eyebrow {
+  color: #c084fc;
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.home-welcome h1 {
+  font-size: clamp(36px, 5vw, 65px);
+  margin: 15px 0;
+}
+
+.home-welcome h1 span {
+  color: #a855f7;
+}
+
+.home-welcome > p:not(.home-eyebrow) {
+  color: #b3b3b3;
+  font-size: 18px;
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+.home-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 25px;
+  border-radius: 10px;
+  background: #a855f7;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.home-button:hover {
+  background: #9333ea;
+  transform: translateY(-2px);
+}
+
+.home-section {
+  margin-bottom: 50px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  font-size: 26px;
+}
+
+.section-heading a {
+  color: #c084fc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Acceso rapido */
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.quick-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #242424;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.quick-card:hover,
+.home-song-card:hover {
+  background: #333;
+  transform: translateY(-3px);
+}
+
+.quick-cover {
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+}
+
+/* Coleccion musical */
+
+.home-songs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.home-song-card {
+  background: #202020;
+  padding: 18px;
+  border-radius: 12px;
+  color: white;
+  text-decoration: none;
+  transition: 0.2s;
+  min-width: 0;
+}
+
+.home-song-cover {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  max-height: 190px;
+  object-fit: cover;
+  border-radius: 9px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.home-cover-fallback {
+  background: linear-gradient(135deg, #512da8, #a855f7);
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 65px;
+}
+
+.home-song-card h3 {
+  margin-bottom: 7px;
+}
+
+.home-song-card p,
+.home-empty {
+  color: #b3b3b3;
+}
+
+/* =========================
+   RESPONSIVE INICIO
+========================= */
+
+@media (max-width: 800px) {
+  .quick-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-songs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-welcome {
+    padding: 35px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 45px 22px;
+    margin-bottom: 40px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured h2 {
+    font-size: 24px;
+  }
+
+  .player-main {
+    gap: 7px;
+  }
+
+  .player-progress {
+    gap: 6px;
+  }
+
+  .player-progress input {
+    width: 100px;
+  }
+
+  .volume-control {
+    margin-left: 41px;
+  }
+
+  .song-card .song-actions button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 500px) {
+  .home-page {
+    padding: 18px;
+  }
+
+  .home-welcome {
+    padding: 25px;
+  }
+
+  .quick-grid,
+  .home-songs {
+    grid-template-columns: 1fr;
+  }
+}
+.song-card .player-button {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: #c084fc;
+}
+
+.pause-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 16px;
+  height: 18px;
+}
+
+.pause-icon span {
+  display: block;
+  width: 3px;
+  height: 15px;
+  flex-shrink: 0;
+  border-radius: 1px;
+  background: currentColor;
+}
